@@ -89,7 +89,7 @@ A manifest that was switched off keeps its URL on a disabled destination rather 
 ## Configuration
 
 Configured through Typewriter's manifest system, in the web editor. Requires Typewriter
-`0.9.0-beta-177` on Paper and the Basic extension; the JDA library is bundled.
+`0.9.0-beta-178` on Paper and the Basic extension; the JDA library is bundled.
 
 | Entry | Id |
 |---|---|
